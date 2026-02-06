@@ -1,0 +1,87 @@
+/* -------------------------
+   GENERAL BODY STYLING
+------------------------- */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f9f9f9; /* soft light gray */
+  padding: 20px;
+  margin: 0;
+}
+
+/* -------------------------
+   NAVIGATION BAR
+------------------------- */
+nav {
+  background-color: #1abc9c; /* teal */
+  padding: 10px;
+  border-radius: 5px;
+  margin-bottom: 20px;
+}
+
+nav a {
+  color: #ffffff;            /* white links */
+  margin-right: 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #f1c40f;           /* golden yellow on hover */
+}
+
+/* -------------------------
+   HEADINGS
+------------------------- */
+h1, h2 {
+  color: #2c3e50;           /* dark navy */
+  margin-bottom: 10px;
+}
+
+/* -------------------------
+   PARAGRAPHS & LISTS
+------------------------- */
+p, li {
+  color: #555555;           /* dark gray */
+  line-height: 1.6;
+}
+
+/* -------------------------
+   BUTTONS
+------------------------- */
+button {
+  background-color: #e67e22; /* coral/orange */
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-top: 10px;
+}
+
+button:hover {
+  background-color: #d35400; /* darker orange */
+}
+
+/* -------------------------
+   LINKS INSIDE CONTENT
+------------------------- */
+a {
+  color: #2980b9;           /* blue links */
+  text-decoration: underline;
+}
+
+a:hover {
+  color: #16a085;           /* teal on hover */
+}
+
+/* -------------------------
+   CONTAINER SECTION
+------------------------- */
+section {
+  background-color: #ffffff; /* white background for sections */
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
